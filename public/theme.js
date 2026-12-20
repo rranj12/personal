@@ -1,7 +1,7 @@
 (() => {
   const root = document.documentElement;
   try {
-    if (localStorage.getItem('theme') === 'dark') root.dataset.theme = 'dark';
+    if (sessionStorage.getItem('theme') === 'dark') root.dataset.theme = 'dark';
   } catch {}
 
   document.addEventListener('DOMContentLoaded', () => {
@@ -16,7 +16,7 @@
       const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
       root.dataset.theme = next;
       updateLabel();
-      try { localStorage.setItem('theme', next); } catch {}
+      try { sessionStorage.setItem('theme', next); } catch {}
     });
   });
 })();
