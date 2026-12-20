@@ -3,20 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="I’m 20 and study CS/Bio at Stanford University. I do computational biology research in the Goodarzi Group at Arc Institute, and non-invasive neuromodulation in the Airan Group at Stanford Medicine." />
+  <meta name="description" content="I’m an undergrad studying CS + Biology at Stanford University. I currently do ML research in the Goodarzi Group at Arc Institute." />
   <title>Rishabh Ranjan</title>
-  <script>
-    (function () {
-      try {
-        if (localStorage.getItem('theme') === 'light') {
-          document.documentElement.setAttribute('data-theme', 'light');
-        }
-      } catch (e) {}
-    })();
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet" />
+  <script src="/theme.js"></script>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -32,117 +21,41 @@
           <span class="nav-sep">/</span>
           <a href="thoughts.html">THOUGHTS</a>
         </nav>
-        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode" title="Toggle theme">
-          <svg class="theme-toggle__icon theme-toggle__icon--moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-          </svg>
-          <svg class="theme-toggle__icon theme-toggle__icon--sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4" />
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
-          </svg>
-        </button>
+        <div class="header-actions">
+          <a href="mailto:rranjan2@stanford.edu" aria-label="Email" title="Email"><svg aria-hidden="true" width="17" height="17"><use href="/header-icons.svg#envelope"></use></svg></a>
+          <a href="https://www.linkedin.com/in/rishabhranj/" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" width="17" height="17"><use href="/header-icons.svg#linkedin"></use></svg></a>
+          <a href="https://github.com/rranj12" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" width="17" height="17"><use href="/header-icons.svg#github"></use></svg></a>
+          <a href="https://x.com/rishabh12ranjan" aria-label="X" title="X"><svg aria-hidden="true" width="17" height="17"><use href="/header-icons.svg#twitter-x"></use></svg></a>
+          <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+            <svg class="sun" aria-hidden="true" width="17" height="17"><use href="/header-icons.svg#sun"></use></svg>
+            <svg class="moon" aria-hidden="true" width="17" height="17"><use href="/header-icons.svg#moon"></use></svg>
+          </button>
+        </div>
       </div>
       <div class="portrait">
-        <img src="bw%20headshot.png" alt="Rishabh Ranjan" width="192" height="192" loading="eager" decoding="async" />
+        <img src="headshot.webp" alt="Rishabh Ranjan" width="192" height="192" loading="eager" decoding="async" />
       </div>
       <h1>RISHABH RANJAN<span class="caret">_</span></h1>
-      <p class="location">Palo Alto, CA</p>
+      <p class="location">San Francisco Bay Area, CA</p>
 
       <div class="spacer"></div>
 
       <h2>ABOUT</h2>
       <div class="about">
-        <p>I’m 20 and study CS/Bio at Stanford University. I do computational biology research in the <a href="https://arcinstitute.org/labs/goodarzilab" target="_blank" rel="noopener noreferrer">Goodarzi Group</a> at <a href="https://arcinstitute.org/" target="_blank" rel="noopener noreferrer">Arc Institute</a>, and non-invasive neuromodulation in the <a href="https://airan-lab.stanford.edu/" target="_blank" rel="noopener noreferrer">Airan Group</a> at Stanford Medicine. I also support life sciences investment at <a href="https://www.alix.vc/" target="_blank" rel="noopener noreferrer">Alix Ventures</a>.</p>
-        <p>In summer 2026, I worked at <a href="https://www.sedona.health/" target="_blank" rel="noopener noreferrer">Sedona Health</a> in New York City as an AI research engineer intern.</p>
-        <p>I believe AI for science is the real next frontier — and I’m mostly interested in what happens when foundation models meet biology.</p>
+        <p>I’m an undergrad studying CS + Biology at Stanford University. I’m interested in applications of AI in science, especially in drug discovery, molecular dynamics, directed evolution, and autonomous labs.</p>
+        <p>I currently do ML research in the <a href="https://arcinstitute.org/labs/goodarzilab" target="_blank" rel="noopener noreferrer">Goodarzi Group</a> at <a href="https://arcinstitute.org/" target="_blank" rel="noopener noreferrer">Arc Institute</a>. I also support life science investment at <a href="https://www.alix.vc/" target="_blank" rel="noopener noreferrer">Alix Ventures</a>.</p>
+        <p>Previously:</p>
+        <ul class="experience-list">
+          <li>Interned at <a href="https://www.sedona.health/" target="_blank" rel="noopener noreferrer">Sedona Health</a>, researching multi-omics modeling</li>
+          <li>Worked on non-invasive neuromodulation in the <a href="https://airan-lab.stanford.edu/" target="_blank" rel="noopener noreferrer">Airan Group</a> at Stanford</li>
+        </ul>
       </div>
       <h2>INTERESTS</h2>
-      <p>I enjoy music (listening and playing), cooking and trying new cuisines, traveling, hiking, and sports. </p>
+      <p>I enjoy exploring food culture and gastronomy, sports, hiking, bossa nova, making coffee.</p>
 
-      <h2>CONNECT</h2>
-      <p class="connect">
-        Please feel free to reach out.
-        <button type="button" class="copy-email-btn" id="copy-email-btn" aria-label="Copy rranjan2@stanford.edu to clipboard">Copy email</button>,
-        or connect over
-        <a href="https://www.linkedin.com/in/rishabhranj/" target="_blank" rel="noopener noreferrer">Linkedin</a>,
-        <a href="https://x.com/rishabh12ranjan" target="_blank" rel="noopener noreferrer">X</a>.
-      </p>
-
-      <div class="separator">[***]</div>
-      <blockquote>"The reason to finish is to start something new." — Rick Rubin</blockquote>
     </div>
 
   </div>
-
-  <script>
-    (function () {
-      var root = document.documentElement;
-      var KEY = 'theme';
-      var toggle = document.getElementById('theme-toggle');
-      function applyTheme(light) {
-        if (light) {
-          root.setAttribute('data-theme', 'light');
-          try { localStorage.setItem(KEY, 'light'); } catch (e) {}
-          if (toggle) {
-            toggle.setAttribute('aria-label', 'Switch to dark mode');
-            toggle.setAttribute('title', 'Switch to dark mode');
-          }
-        } else {
-          root.removeAttribute('data-theme');
-          try { localStorage.setItem(KEY, 'dark'); } catch (e) {}
-          if (toggle) {
-            toggle.setAttribute('aria-label', 'Switch to light mode');
-            toggle.setAttribute('title', 'Switch to light mode');
-          }
-        }
-      }
-      function isLight() {
-        return root.getAttribute('data-theme') === 'light';
-      }
-      if (toggle) {
-        applyTheme(isLight());
-        toggle.addEventListener('click', function () {
-          applyTheme(!isLight());
-        });
-      }
-    })();
-  </script>
-  <script>
-    (function () {
-      var btn = document.getElementById('copy-email-btn');
-      if (!btn) return;
-      var email = 'rranjan2@stanford.edu';
-      var label = 'Copy email';
-      var resetTimer;
-      btn.addEventListener('click', function () {
-        function showCopied() {
-          clearTimeout(resetTimer);
-          btn.textContent = 'Copied!';
-          resetTimer = setTimeout(function () {
-            btn.textContent = label;
-          }, 2500);
-        }
-        function fallbackCopy() {
-          var ta = document.createElement('textarea');
-          ta.value = email;
-          ta.setAttribute('readonly', '');
-          ta.style.position = 'fixed';
-          ta.style.left = '-9999px';
-          document.body.appendChild(ta);
-          ta.select();
-          try {
-            if (document.execCommand('copy')) showCopied();
-          } catch (e) {}
-          document.body.removeChild(ta);
-        }
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(email).then(showCopied).catch(fallbackCopy);
-        } else {
-          fallbackCopy();
-        }
-      });
-    })();
-  </script>
 
 </body>
 </html>

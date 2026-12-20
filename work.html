@@ -4,18 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Work — Rishabh Ranjan</title>
-  <script>
-    (function () {
-      try {
-        if (localStorage.getItem('theme') === 'light') {
-          document.documentElement.setAttribute('data-theme', 'light');
-        }
-      } catch (e) {}
-    })();
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet" />
+  <script src="/theme.js"></script>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -31,15 +20,16 @@
           <span class="nav-sep">/</span>
           <a href="thoughts.html">THOUGHTS</a>
         </nav>
-        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode" title="Toggle theme">
-          <svg class="theme-toggle__icon theme-toggle__icon--moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-          </svg>
-          <svg class="theme-toggle__icon theme-toggle__icon--sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4" />
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
-          </svg>
-        </button>
+        <div class="header-actions">
+          <a href="mailto:rranjan2@stanford.edu" aria-label="Email" title="Email"><svg aria-hidden="true" width="17" height="17"><use href="/header-icons.svg#envelope"></use></svg></a>
+          <a href="https://www.linkedin.com/in/rishabhranj/" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" width="17" height="17"><use href="/header-icons.svg#linkedin"></use></svg></a>
+          <a href="https://github.com/rranj12" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" width="17" height="17"><use href="/header-icons.svg#github"></use></svg></a>
+          <a href="https://x.com/rishabh12ranjan" aria-label="X" title="X"><svg aria-hidden="true" width="17" height="17"><use href="/header-icons.svg#twitter-x"></use></svg></a>
+          <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+            <svg class="sun" aria-hidden="true" width="17" height="17"><use href="/header-icons.svg#sun"></use></svg>
+            <svg class="moon" aria-hidden="true" width="17" height="17"><use href="/header-icons.svg#moon"></use></svg>
+          </button>
+        </div>
       </div>
 
       <h1>WORK</h1>
@@ -47,16 +37,45 @@
       <div class="projects">
 
         <div class="project-card">
-          <div class="project-media project-media--placeholder">
-            <span class="project-media__label">Coming Soon</span>
+          <div class="project-media">
+            <img class="paper-figure" src="/images/stable-mlip.png" width="1260" height="606" alt="Survival times for aspirin and naphthalene simulations under two stability checks, comparing baseline models with ROAM and ROAM+" />
           </div>
           <div class="project-body">
-            <h2 class="project-title">BioChain</h2>
+            <h2 class="project-title">Stable Molecular Dynamics with Machine-Learned Interatomic Potentials</h2>
             <p class="project-desc">
-              A multi-scale biological reasoning system that chains foundation models through an LLM orchestrator with learned cross-scale translation bridges to answer questions spanning DNA, protein, and cell levels.
+              Developed ROAM and ROAM+ to fine-tune interatomic potentials using failures from short simulations. In tests on aspirin and naphthalene, ROAM+ kept simulations physically valid two to four times longer in three of four settings.
             </p>
             <div class="project-footer">
-              <div class="project-links"></div>
+              <div class="project-links">
+                <a href="https://github.com/rranj12/MLIP_Stability_Training" target="_blank" rel="noopener" class="project-link">
+                  <svg width="12" height="12" fill="currentColor" aria-hidden="true"><use href="/header-icons.svg#github"></use></svg>
+                  GitHub
+                </a>
+                <a href="/images/StableMLIP_paper.pdf" target="_blank" rel="noopener" class="project-link">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                  Paper
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-media">
+            <img class="paper-figure" src="/images/boltz2-stereoselectivity.png" width="1260" height="492" alt="Overlaid structures of two mirror-image ligands in the PORCN binding pocket at different stages of Boltz-2 inference" />
+          </div>
+          <div class="project-body">
+            <h2 class="project-title">Stereoselectivity in Boltz-2 Binding Affinity Predictions</h2>
+            <p class="project-desc">
+              Tested whether Boltz-2 can distinguish mirror-image molecules when predicting binding affinity.
+            </p>
+            <div class="project-footer">
+              <div class="project-links">
+                <a href="https://github.com/rranj12/boltz2-stereoselectivity" target="_blank" rel="noopener" class="project-link">
+                  <svg width="12" height="12" fill="currentColor" aria-hidden="true"><use href="/header-icons.svg#github"></use></svg>
+                  GitHub
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -110,39 +129,6 @@
 
   </div>
 
-  <script>
-    (function () {
-      var root = document.documentElement;
-      var KEY = 'theme';
-      var toggle = document.getElementById('theme-toggle');
-      function applyTheme(light) {
-        if (light) {
-          root.setAttribute('data-theme', 'light');
-          try { localStorage.setItem(KEY, 'light'); } catch (e) {}
-          if (toggle) {
-            toggle.setAttribute('aria-label', 'Switch to dark mode');
-            toggle.setAttribute('title', 'Switch to dark mode');
-          }
-        } else {
-          root.removeAttribute('data-theme');
-          try { localStorage.setItem(KEY, 'dark'); } catch (e) {}
-          if (toggle) {
-            toggle.setAttribute('aria-label', 'Switch to light mode');
-            toggle.setAttribute('title', 'Switch to light mode');
-          }
-        }
-      }
-      function isLight() {
-        return root.getAttribute('data-theme') === 'light';
-      }
-      if (toggle) {
-        applyTheme(isLight());
-        toggle.addEventListener('click', function () {
-          applyTheme(!isLight());
-        });
-      }
-    })();
-  </script>
 
 </body>
 </html>
